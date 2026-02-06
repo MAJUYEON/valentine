@@ -1,0 +1,86 @@
+/* ------------------ 전체 배경 핑크 ------------------ */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: pink; /* 전체 배경 핑크 */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+}
+
+/* ------------------ 흰색 액자 박스 ------------------ */
+.container {
+    background: white;      /* 액자 배경 흰색 */
+    padding: 60px 80px;     /* 여백 넉넉하게 */
+    text-align: center;
+    border-radius: 20px;    /* 모서리 둥글게 */
+    box-shadow: 0 0 20px rgba(0,0,0,0.1); /* 살짝 그림자 */
+    position: relative;      /* No 버튼 움직임 대비 */
+}
+
+/* ------------------ 버튼 공통 스타일 ------------------ */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+/* ------------------ Yes 버튼 (진한 핑크) ------------------ */
+#yesBtn {
+    background-color: #FF1493;  /* 진한 핑크 */
+    color: white;
+    font-size: 30px;     /* 글씨 크게 */
+    padding: 15px 40px;
+    margin: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ------------------ No 버튼 (연한 회색) ------------------ */
+#noBtn {
+    background-color: #D3D3D3;  /* 연한 회색 */
+    color: black;                /* 글씨는 검정 */
+    position: absolute;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ------------------ YAYY + chiikawa GIF 처음엔 숨김 ------------------ */
+.hidden {
+    display: none;
+}
+
+/* ------------------ 중앙에 YAYY + GIF ------------------ */
+#yayContainer {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 9999;
+}
+
+#yayBox h1 {
+    font-size: 70px; /* 글씨 크게 */
+    color: #FF69B4;
+    margin: -80px 0 0 0; /* 위로 80px 올림 */
+}
+
+/* ------------------ GIF 크기 + 살짝 떠 있는 효과 ------------------ */
+#chiikawaGif {
+    width: 500px; /* GIF 크기 조절 */
+    animation: float 2s infinite alternate; /* 위아래 살짝 움직임 */
+    margin-top: 80px; /* 기존보다 조금 더 내려서 YAYY와 간격 확보 */
+}
+
+
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-20px); }
+}
